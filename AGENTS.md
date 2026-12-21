@@ -13,7 +13,7 @@ Antes de dar por terminado un cambio importante (pedidos, precios, datos de prod
 ---
 tipo: peticion
 de: <tu nombre, solo letras, números, . _ ->
-programa: cursor    # o codex
+programa: cursor    # o claude, o codex
 ronda: 1
 que_comprobar: <qué tiene que mirar el revisor, en una línea>
 ---
